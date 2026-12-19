@@ -16,4 +16,4 @@
 
 ## Langue
 
-Français de préférence. Allemand et anglais acceptés.
+Français, allemand ou anglais : les trois sont bienvenus.
