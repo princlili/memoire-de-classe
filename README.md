@@ -2,7 +2,7 @@
 
 **Du constat à la règle : enseigner avec une IA qui n'oublie pas votre classe.**
 
-*English summary at the end.*
+*English: [README.en.md](README.en.md).*
 
 Une IA ne se souvient de rien d'une conversation à l'autre. Elle invente ce qu'elle ignore de votre classe et produit des fiches jolies et creuses. Cette méthode lui donne une mémoire : ce que vous observez en classe devient, peu à peu, des règles courtes et datées, rangées dans quelques fichiers texte. L'IA les relit avant chaque séance qu'elle vous aide à préparer.
 
@@ -96,7 +96,8 @@ Les teaching_contexts contiennent des données sur des élèves : ils restent pr
 ## Contenu
 
 ```
-README.md                  ce fichier
+README.md                  ce fichier (version de référence)
+README.en.md               le même README en anglais
 AGENTS.md                  pour une IA qui lit ce dépôt ou applique la méthode
 CHANGELOG.md               évolution de la méthode, par version
 CONTRIBUTING.md            comment participer
@@ -119,10 +120,3 @@ Pierre Vaucher, enseignant de français langue étrangère, Suisse. Les règles 
 
 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.fr) : réutiliser et adapter librement, en citant la source et en partageant à son tour sous la même licence.
 
----
-
-## English summary
-
-**Mémoire de classe** ("class memory") is a method for teaching with an AI assistant over a whole school year. The teacher observes; the AI turns observations into short, dated rules with stable IDs; lesson materials cite the IDs instead of restating rules. Everything lives in a few text files, not in chat history: one file per class for facts and field notes, one shared file of design rules, one file of project instructions saying where each rule lives. A field observation becomes a rule only once it recurs. Retired rules leave a tombstone; IDs are never reused. You can start without any setup: write three minutes of notes after each lesson and paste them into your AI before planning the next one.
-
-Case study: French as a foreign language, vocational teenagers in German-speaking Switzerland, A1–A2, one teacher, Claude (Anthropic). Work in progress. Files are in French. Contributions from teachers and researchers in any discipline are welcome.
