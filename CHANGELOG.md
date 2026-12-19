@@ -2,6 +2,10 @@
 
 Ce fichier suit l'évolution de la méthode publiée. Les fichiers de travail d'un projet n'ont pas de journal : leur historique est dans git.
 
+## v0.2.1 · 19.12.2026
+
+- Archivage sur Zenodo : chaque version reçoit un DOI, pour pouvoir être citée.
+
 ## v0.2.0 · 19.12.2026
 
 - Second exemple : le patterns réel du projet H3 (trois classes, A2 face à un manuel B1), anonymisé.

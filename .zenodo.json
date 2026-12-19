@@ -1,0 +1,9 @@
+{
+  "title": "Mémoire de classe : du constat à la règle, enseigner avec une IA qui n'oublie pas votre classe",
+  "upload_type": "other",
+  "description": "<p>Méthode de travail entre un enseignant et une IA, documentée à partir d'un cas réel : français langue étrangère, adolescents en formation commerciale en Suisse alémanique, cinq classes dans deux projets menés en parallèle. Ce que l'enseignant observe en classe devient, peu à peu, des règles courtes, datées et identifiées, rangées dans des fichiers texte que l'IA relit avant chaque séance. Le dépôt contient la méthode, des gabarits, deux fichiers de règles réels anonymisés et une comparaison entre les deux projets. Version de travail.</p><p>A method for teaching with an AI assistant over a school year: classroom observations become short, dated rules with stable IDs, kept in versioned text files. Case study in French as a foreign language. Files in French, README also in English.</p>",
+  "creators": [{"name": "Vaucher, Pierre"}],
+  "license": "cc-by-sa-4.0",
+  "language": "fra",
+  "keywords": ["français langue étrangère", "FLE", "didactique", "intelligence artificielle", "IA en éducation", "pratique réflexive", "conception de séance", "AI in education", "teacher knowledge"]
+}
