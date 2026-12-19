@@ -1,4 +1,5 @@
 # Mémoire de classe
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25426369.svg)](https://doi.org/10.5281/zenodo.25426369)
 
 **From observation to rule: teaching with an AI that doesn't forget your class.**
 
@@ -117,6 +118,10 @@ This repository contains no student data, no internal school documents, no textb
 ## Author
 
 Pierre Vaucher, teacher of French as a foreign language, Switzerland. The rules in the examples cite "Pierre": that is him.
+
+## How to cite
+
+Vaucher, P. (2026). *Mémoire de classe : du constat à la règle, enseigner avec une IA qui n'oublie pas votre classe*. Zenodo. https://doi.org/10.5281/zenodo.25426369
 
 ## Licence
 

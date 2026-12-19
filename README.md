@@ -1,4 +1,5 @@
 # Mémoire de classe
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25426369.svg)](https://doi.org/10.5281/zenodo.25426369)
 
 **Du constat à la règle : enseigner avec une IA qui n'oublie pas votre classe.**
 
@@ -117,6 +118,10 @@ Ce dépôt ne contient aucune donnée d'élève, aucun document interne d'établ
 ## Auteur
 
 Pierre Vaucher, enseignant de français langue étrangère, Suisse. Les règles des exemples citent « Pierre » : c'est lui.
+
+## Citer
+
+Vaucher, P. (2026). *Mémoire de classe : du constat à la règle, enseigner avec une IA qui n'oublie pas votre classe*. Zenodo. https://doi.org/10.5281/zenodo.25426369
 
 ## Licence
 
