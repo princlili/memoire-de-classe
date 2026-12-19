@@ -71,9 +71,9 @@ Et du temps humain. Une règle naît de la répétition, pas d'une seule séance
 
 ## D'où ça vient
 
-Un cas réel : français langue étrangère, adolescents en formation commerciale en Suisse alémanique, niveau A1–A2. Un seul enseignant, plusieurs classes depuis 2026, une IA (Claude, d'Anthropic) utilisée dans un « projet », c'est-à-dire un espace qui garde des fichiers d'une conversation à l'autre. D'autres IA offrent un espace semblable.
+Un cas réel : français langue étrangère, adolescents en formation commerciale en Suisse alémanique. Un seul enseignant, une IA (Claude, d'Anthropic) utilisée dans des « projets », c'est-à-dire des espaces qui gardent des fichiers d'une conversation à l'autre. D'autres IA offrent un espace semblable.
 
-Une première version des règles est née dans d'autres classes du même enseignant. L'exemple publié ici documente les deux classes de l'année 2026–2027 où la méthode a pris sa forme actuelle.
+La méthode est née dans une classe du printemps 2026. Depuis août 2026, elle tourne en parallèle dans deux projets, soit cinq classes : deux classes de débutants (A1–A2, manuel *Français.com*) et trois classes plus avancées (A2 face à un manuel B1). Les deux fichiers de règles sont publiés, et une comparaison montre ce qui converge d'un projet à l'autre, ce qui diverge et ce qui a circulé : [`exemples/convergences.md`](exemples/convergences.md).
 
 L'amélioration des cours, ressources et mise en œuvre, a été nette selon l'enseignant. Elle n'a pas été mesurée.
 
@@ -88,7 +88,7 @@ L'amélioration des cours, ressources et mise en œuvre, a été nette selon l'e
 
 1. Copier le dossier `gabarits/`.
 2. Remplir un teaching_context par classe, en commençant par le §0 : horaire, salles, effectif, matériel.
-3. Partir d'un patterns vide. On peut aussi reprendre l'exemple, mais chaque règle y repasse alors en ⚠ « à vérifier », décisions comprises : ce sont les constats et les choix d'un autre enseignant, rien n'a encore été vérifié chez vous. Certaines règles sont liées au cas d'origine (consignes en allemand, manuel, deux salles) et sont à réécrire ou à retirer.
+3. Partir d'un patterns vide. On peut aussi reprendre un des exemples, mais chaque règle y repasse alors en ⚠ « à vérifier », décisions comprises : ce sont les constats et les choix d'un autre enseignant, rien n'a encore été vérifié chez vous. Certaines règles sont liées au cas d'origine (consignes en allemand, manuel, deux salles) et sont à réécrire ou à retirer.
 4. Adapter `gabarits/instructions_projet.md`, le coller dans les instructions du projet de votre IA, et y déposer les fichiers.
 
 Les teaching_contexts contiennent des données sur des élèves : ils restent privés.
@@ -103,7 +103,9 @@ CHANGELOG.md               évolution de la méthode, par version
 CONTRIBUTING.md            comment participer
 methode/boucle.md          la méthode en détail, et ses pièges
 gabarits/                  fichiers vides à copier
-exemples/patterns_h1.md    le patterns réel du cas d'origine, anonymisé
+exemples/patterns_h1.md    le patterns réel des deux classes de débutants, anonymisé
+exemples/patterns_h3.md    le patterns réel des trois classes plus avancées, anonymisé
+exemples/convergences.md   ce qui converge et diverge entre les deux projets
 ```
 
 ## Participer
@@ -114,7 +116,7 @@ Ce dépôt ne contient aucune donnée d'élève, aucun document interne d'établ
 
 ## Auteur
 
-Pierre Vaucher, enseignant de français langue étrangère, Suisse. Les règles de l'exemple citent « Pierre » : c'est lui.
+Pierre Vaucher, enseignant de français langue étrangère, Suisse. Les règles des exemples citent « Pierre » : c'est lui.
 
 ## Licence
 

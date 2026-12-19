@@ -1,7 +1,7 @@
 # patterns_h1.md · mémoire didactique
 ## FLE H1 · Français.com A1–A2 · deux classes H1, école professionnelle commerciale, Suisse alémanique
 
-> **Exemple réel, anonymisé.** État au 19.12.2026. Les deux classes sont nommées « classe A » et « classe B ». Lexique : voir [`README.md`](README.md) de ce dossier. À la transposition chez un autre enseignant, tout repasse en ⚠, décisions (◆) comprises ; le commentaire ci-dessous, écrit pour ses propres projets, garde les ◆.
+> **Exemple réel, anonymisé.** État au 19.12.2026. Les deux classes sont nommées « classe A » et « classe B » ; les classes C, D et E sont celles de [`patterns_h3.md`](patterns_h3.md). Lexique : voir [`README.md`](README.md) de ce dossier. À la transposition chez un autre enseignant, tout repasse en ⚠, décisions (◆) comprises ; le commentaire ci-dessous, écrit pour ses propres projets, garde les ◆.
 
 <!--
 À QUOI SERT CE FICHIER : concevoir une séance, son Arbeitsblatt et son canevas.

@@ -71,9 +71,9 @@ And human time. A rule is born from repetition, not from a single lesson. An AI 
 
 ## Where it comes from
 
-A real case: French as a foreign language, teenagers in commercial vocational training in German-speaking Switzerland, level A1–A2. One teacher, several classes since 2026, one AI (Claude, by Anthropic) used in a "project", that is, a space that keeps files from one conversation to the next. Other AIs offer a similar space.
+A real case: French as a foreign language, teenagers in commercial vocational training in German-speaking Switzerland. One teacher, one AI (Claude, by Anthropic) used in "projects", that is, spaces that keep files from one conversation to the next. Other AIs offer a similar space.
 
-A first version of the rules was born in other classes of the same teacher. The example published here documents the two classes of the 2026–2027 school year in which the method took its current form.
+The method was born in one class in spring 2026. Since August 2026, it has run in parallel in two projects, five classes in all: two beginner classes (A1–A2, textbook *Français.com*) and three more advanced classes (A2 working with a B1 textbook). Both rule files are published, with a comparison of what converges between the two projects, what diverges and what moved from one to the other (in French): [`exemples/convergences.md`](exemples/convergences.md).
 
 The improvement in lessons, both materials and delivery, was clear according to the teacher. It has not been measured.
 
@@ -88,7 +88,7 @@ The improvement in lessons, both materials and delivery, was clear according to 
 
 1. Copy the `gabarits/` (templates) folder.
 2. Fill in one teaching_context per class, starting with §0: timetable, rooms, class size, materials.
-3. Start from an empty patterns. You can also reuse the example, but then every rule goes back to ⚠ "to be checked", decisions included: these are another teacher's observations and choices, and nothing has been checked in your classroom yet. Some rules are tied to the original case (instructions in German, textbook, two rooms) and need rewriting or removing.
+3. Start from an empty patterns. You can also reuse one of the examples, but then every rule goes back to ⚠ "to be checked", decisions included: these are another teacher's observations and choices, and nothing has been checked in your classroom yet. Some rules are tied to the original case (instructions in German, textbook, two rooms) and need rewriting or removing.
 4. Adapt `gabarits/instructions_projet.md`, paste it into your AI project's instructions, and add the files to the project.
 
 teaching_contexts contain data about students: they stay private.
@@ -103,7 +103,9 @@ CHANGELOG.md               how the method evolves, by version
 CONTRIBUTING.md            how to take part
 methode/boucle.md          the method in detail, and its pitfalls
 gabarits/                  empty templates to copy
-exemples/patterns_h1.md    the real patterns of the original case, anonymised
+exemples/patterns_h1.md    the real patterns of the two beginner classes, anonymised
+exemples/patterns_h3.md    the real patterns of the three more advanced classes, anonymised
+exemples/convergences.md   what converges and diverges between the two projects
 ```
 
 ## Taking part
@@ -114,7 +116,7 @@ This repository contains no student data, no internal school documents, no textb
 
 ## Author
 
-Pierre Vaucher, teacher of French as a foreign language, Switzerland. The rules in the example cite "Pierre": that is him.
+Pierre Vaucher, teacher of French as a foreign language, Switzerland. The rules in the examples cite "Pierre": that is him.
 
 ## Licence
 
